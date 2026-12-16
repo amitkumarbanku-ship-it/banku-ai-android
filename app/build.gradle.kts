@@ -15,13 +15,11 @@ android {
         versionName = "1.0"
     }
 
-    // Java Version 17
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
 
-    // Kotlin Version 17
     kotlinOptions {
         jvmTarget = "17"
     }
